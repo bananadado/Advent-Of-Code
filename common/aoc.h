@@ -33,7 +33,7 @@ namespace aoc {
 // A path passed as the first program argument overrides both.
 inline std::string input_path(int argc = 0, char **argv = nullptr, bool example = false) {
     if (argc > 1) return argv[1];
-    return std::string(AOC_INPUT_DIR) + "/" + AOC_DAY + (example ? ".example.txt" : ".txt");
+    return std::string(AOC_INPUT_DIR) + "/" + (example ? "example.txt" : "input.txt");
 }
 
 inline std::string read_all(const std::string &path) {
