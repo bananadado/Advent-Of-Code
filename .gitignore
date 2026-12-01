@@ -1,0 +1,7 @@
+# CLion / CMake
+.idea/
+cmake-build-*/
+build/
+
+# AoC asks that puzzle inputs aren't published
+inputs/
