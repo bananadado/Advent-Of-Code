@@ -1,0 +1,1 @@
+getting completely skill issued by c++
