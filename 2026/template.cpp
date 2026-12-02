@@ -1,4 +1,4 @@
-// Copy to NN.cpp (e.g. 01.cpp), then reload CMake. Input goes in inputs/NN.txt.
+// Copy to NN.cpp (e.g. 01.cpp), then reload CMake. Input goes in inputs/example.txt otherwise input.txt
 #include "aoc.h"
 using namespace std;
 
